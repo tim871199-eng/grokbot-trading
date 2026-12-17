@@ -2,12 +2,12 @@
  "currency": "EUR",
  "rules": "Spielgeld 10 € · Stop −3 % · ab +0,10 € Trailing · nur Coins < 1 % Kosten",
  "pricing_model": "Jupiter ExactIn quotes + network fee; EUR via SOL/USD×USD/EUR; 20-agent desk",
- "as_of": "17.12.2026, 00:36:48",
+ "as_of": "17.12.2026, 01:04:25",
  "data_time": "2026-12-17T00:36:47+01:00",
- "as_of_iso": "2026-12-17T00:36:48+01:00",
+ "as_of_iso": "2026-12-17T01:04:25+01:00",
  "bot_running": true,
- "bot_stale": false,
- "bot_stale_sec": 1.424991,
+ "bot_stale": true,
+ "bot_stale_sec": 1658.337127,
  "last_cycle": "00:36",
  "start": 10.0,
  "equity": 7.43,
@@ -320,8 +320,8 @@
    "equity": 7.43
   },
   {
-   "t": "2026-12-17T00:36:48+01:00",
-   "label": "00:36",
+   "t": "2026-12-17T01:04:25+01:00",
+   "label": "01:04",
    "equity": 7.43
   }
  ],
@@ -1752,7 +1752,7 @@
  ],
  "agent_count": 22,
  "readiness": {
-  "days_running": 37.91,
+  "days_running": 37.93,
   "days_needed": 3,
   "trades_closed": 18,
   "trades_needed": 30,
@@ -1938,5 +1938,5 @@
   "agents_against": []
  },
  "ticker": [],
- "server_time": 1797464209
+ "server_time": 1797465865
 }
