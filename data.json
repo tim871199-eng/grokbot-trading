@@ -2,12 +2,12 @@
  "currency": "EUR",
  "rules": "Spielgeld 10 € · Stop −3 % · ab +0,10 € Trailing · nur Coins < 1 % Kosten",
  "pricing_model": "Jupiter ExactIn quotes + network fee; EUR via SOL/USD×USD/EUR; 20-agent desk",
- "as_of": "17.12.2026, 10:35:14",
+ "as_of": "17.12.2026, 11:04:36",
  "data_time": "2026-12-17T10:35:13+01:00",
- "as_of_iso": "2026-12-17T10:35:14+01:00",
+ "as_of_iso": "2026-12-17T11:04:36+01:00",
  "bot_running": true,
- "bot_stale": false,
- "bot_stale_sec": 1.315868,
+ "bot_stale": true,
+ "bot_stale_sec": 1763.614391,
  "last_cycle": "10:35",
  "start": 10.0,
  "equity": 7.43,
@@ -320,8 +320,8 @@
    "equity": 7.43
   },
   {
-   "t": "2026-12-17T10:35:14+01:00",
-   "label": "10:35",
+   "t": "2026-12-17T11:04:36+01:00",
+   "label": "11:04",
    "equity": 7.43
   }
  ],
@@ -1424,13 +1424,6 @@
  ],
  "log": [
   {
-   "time": "10:03:26",
-   "agent": "Logger",
-   "text": "Durchlauf 32514: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
    "time": "10:03:41",
    "agent": "Logger",
    "text": "Durchlauf 32515: 0 Kand., 0 ok, 7,43 €",
@@ -1546,6 +1539,13 @@
    "time": "10:35:13",
    "agent": "Logger",
    "text": "Durchlauf 32531: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "11:04:36",
+   "agent": "Logger",
+   "text": "Durchlauf 32532: 0 Kand., 0 ok, 7,43 €",
    "status": "Durchlauf",
    "tone": "neutral"
   }
@@ -1752,7 +1752,7 @@
  ],
  "agent_count": 22,
  "readiness": {
-  "days_running": 38.32,
+  "days_running": 38.34,
   "days_needed": 3,
   "trades_closed": 18,
   "trades_needed": 30,
@@ -1938,5 +1938,5 @@
   "agents_against": []
  },
  "ticker": [],
- "server_time": 1797500114
+ "server_time": 1797501877
 }
