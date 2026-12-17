@@ -2,13 +2,13 @@
  "currency": "EUR",
  "rules": "Spielgeld 10 € · Stop −3 % · ab +0,10 € Trailing · nur Coins < 1 % Kosten",
  "pricing_model": "Jupiter ExactIn quotes + network fee; EUR via SOL/USD×USD/EUR; 20-agent desk",
- "as_of": "17.12.2026, 09:58:56",
- "data_time": "2026-12-17T09:58:41+01:00",
- "as_of_iso": "2026-12-17T09:58:56+01:00",
+ "as_of": "17.12.2026, 10:03:12",
+ "data_time": "2026-12-17T10:03:11+01:00",
+ "as_of_iso": "2026-12-17T10:03:12+01:00",
  "bot_running": true,
  "bot_stale": false,
- "bot_stale_sec": 15.486021,
- "last_cycle": "09:58",
+ "bot_stale_sec": 0.959038,
+ "last_cycle": "10:03",
  "start": 10.0,
  "equity": 7.43,
  "cash": 7.43,
@@ -17,7 +17,7 @@
  "multiplier": 0.743,
  "pairs_scanned": 315,
  "evaluations": 59219,
- "cycles": 32495,
+ "cycles": 32513,
  "trades_opened": 18,
  "closed_count": 18,
  "wins": 2,
@@ -35,293 +35,293 @@
    "equity": 8.79
   },
   {
-   "t": "2026-11-09T12:07:56+01:00",
-   "label": "12:07",
+   "t": "2026-11-09T12:08:10+01:00",
+   "label": "12:08",
    "equity": 8.65
   },
   {
-   "t": "2026-11-09T23:42:13+01:00",
+   "t": "2026-11-09T23:42:28+01:00",
    "label": "23:42",
    "equity": 8.46
   },
   {
-   "t": "2026-11-10T07:11:55+01:00",
-   "label": "07:11",
+   "t": "2026-11-10T07:12:09+01:00",
+   "label": "07:12",
    "equity": 8.43
   },
   {
-   "t": "2026-11-10T10:23:21+01:00",
+   "t": "2026-11-10T10:23:51+01:00",
    "label": "10:23",
    "equity": 7.43
   },
   {
-   "t": "2026-11-10T13:07:20+01:00",
+   "t": "2026-11-10T13:07:50+01:00",
    "label": "13:07",
    "equity": 7.43
   },
   {
-   "t": "2026-11-10T16:06:31+01:00",
-   "label": "16:06",
+   "t": "2026-11-10T16:07:01+01:00",
+   "label": "16:07",
    "equity": 7.43
   },
   {
-   "t": "2026-11-10T23:23:02+01:00",
+   "t": "2026-11-10T23:23:47+01:00",
    "label": "23:23",
    "equity": 7.43
   },
   {
-   "t": "2026-11-11T08:34:36+01:00",
-   "label": "08:34",
+   "t": "2026-11-11T08:35:21+01:00",
+   "label": "08:35",
    "equity": 7.43
   },
   {
-   "t": "2026-11-12T07:23:45+01:00",
-   "label": "07:23",
+   "t": "2026-11-12T07:24:30+01:00",
+   "label": "07:24",
    "equity": 7.43
   },
   {
-   "t": "2026-11-12T12:13:54+01:00",
-   "label": "12:13",
+   "t": "2026-11-12T12:14:39+01:00",
+   "label": "12:14",
    "equity": 7.43
   },
   {
-   "t": "2026-11-12T16:19:37+01:00",
-   "label": "16:19",
+   "t": "2026-11-12T16:20:22+01:00",
+   "label": "16:20",
    "equity": 7.43
   },
   {
-   "t": "2026-11-13T08:02:43+01:00",
-   "label": "08:02",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-13T23:37:26+01:00",
-   "label": "23:37",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-14T15:04:56+01:00",
-   "label": "15:04",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-15T09:30:19+01:00",
-   "label": "09:30",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-16T02:58:28+01:00",
-   "label": "02:58",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-16T18:03:47+01:00",
-   "label": "18:03",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-17T10:57:57+01:00",
-   "label": "10:57",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-18T05:32:36+01:00",
-   "label": "05:32",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-18T11:32:04+01:00",
-   "label": "11:32",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-18T18:52:05+01:00",
-   "label": "18:52",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-19T12:01:17+01:00",
-   "label": "12:01",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-20T08:03:06+01:00",
+   "t": "2026-11-13T08:03:43+01:00",
    "label": "08:03",
    "equity": 7.43
   },
   {
-   "t": "2026-11-21T04:52:52+01:00",
-   "label": "04:52",
+   "t": "2026-11-14T00:09:18+01:00",
+   "label": "00:09",
    "equity": 7.43
   },
   {
-   "t": "2026-11-22T01:05:55+01:00",
-   "label": "01:05",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-22T19:28:52+01:00",
-   "label": "19:28",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-23T17:36:27+01:00",
-   "label": "17:36",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-24T14:02:47+01:00",
-   "label": "14:02",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-25T09:28:32+01:00",
-   "label": "09:28",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-26T06:59:15+01:00",
-   "label": "06:59",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-27T05:05:27+01:00",
-   "label": "05:05",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-27T23:07:53+01:00",
-   "label": "23:07",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-28T20:34:51+01:00",
-   "label": "20:34",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-29T16:05:23+01:00",
-   "label": "16:05",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-11-30T08:59:15+01:00",
-   "label": "08:59",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-01T04:57:54+01:00",
-   "label": "04:57",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-02T00:31:28+01:00",
-   "label": "00:31",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-02T19:01:07+01:00",
-   "label": "19:01",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-03T12:03:26+01:00",
-   "label": "12:03",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-04T05:07:08+01:00",
-   "label": "05:07",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-05T02:35:35+01:00",
-   "label": "02:35",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-05T20:36:18+01:00",
-   "label": "20:36",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-06T16:29:57+01:00",
-   "label": "16:29",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-07T10:35:55+01:00",
-   "label": "10:35",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-08T01:38:42+01:00",
-   "label": "01:38",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-08T16:31:47+01:00",
-   "label": "16:31",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-09T06:31:25+01:00",
-   "label": "06:31",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-10T04:55:05+01:00",
-   "label": "04:55",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-10T20:00:41+01:00",
-   "label": "20:00",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-11T11:29:59+01:00",
-   "label": "11:29",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-12T05:11:45+01:00",
-   "label": "05:11",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-13T02:29:57+01:00",
-   "label": "02:29",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-13T17:07:08+01:00",
-   "label": "17:07",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-14T07:21:14+01:00",
-   "label": "07:21",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-15T04:00:00+01:00",
-   "label": "04:00",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-15T21:06:07+01:00",
-   "label": "21:06",
-   "equity": 7.43
-  },
-  {
-   "t": "2026-12-16T15:05:34+01:00",
+   "t": "2026-11-14T15:05:56+01:00",
    "label": "15:05",
    "equity": 7.43
   },
   {
-   "t": "2026-12-17T09:58:56+01:00",
-   "label": "09:58",
+   "t": "2026-11-15T09:31:34+01:00",
+   "label": "09:31",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-16T03:34:00+01:00",
+   "label": "03:34",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-16T18:34:40+01:00",
+   "label": "18:34",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-17T11:32:32+01:00",
+   "label": "11:32",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-18T06:02:46+01:00",
+   "label": "06:02",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-18T11:33:34+01:00",
+   "label": "11:33",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-18T18:53:50+01:00",
+   "label": "18:53",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-19T12:03:02+01:00",
+   "label": "12:03",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-20T08:05:06+01:00",
+   "label": "08:05",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-21T04:54:52+01:00",
+   "label": "04:54",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-22T01:29:30+01:00",
+   "label": "01:29",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-22T20:05:02+01:00",
+   "label": "20:05",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-23T18:00:00+01:00",
+   "label": "18:00",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-24T14:29:22+01:00",
+   "label": "14:29",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-25T10:05:56+01:00",
+   "label": "10:05",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-26T07:11:48+01:00",
+   "label": "07:11",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-27T05:07:42+01:00",
+   "label": "05:07",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-28T00:01:55+01:00",
+   "label": "00:01",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-28T21:06:31+01:00",
+   "label": "21:06",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-29T16:34:39+01:00",
+   "label": "16:34",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-11-30T09:27:45+01:00",
+   "label": "09:27",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-01T05:02:10+01:00",
+   "label": "05:02",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-02T01:04:07+01:00",
+   "label": "01:04",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-02T19:32:50+01:00",
+   "label": "19:32",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-03T12:33:03+01:00",
+   "label": "12:33",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-04T05:10:23+01:00",
+   "label": "05:10",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-05T02:57:42+01:00",
+   "label": "02:57",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-05T20:58:42+01:00",
+   "label": "20:58",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-06T16:58:25+01:00",
+   "label": "16:58",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-07T11:01:38+01:00",
+   "label": "11:01",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-08T01:42:12+01:00",
+   "label": "01:42",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-08T16:59:25+01:00",
+   "label": "16:59",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-09T07:04:46+01:00",
+   "label": "07:04",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-10T04:58:50+01:00",
+   "label": "04:58",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-10T21:05:10+01:00",
+   "label": "21:05",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-11T12:27:34+01:00",
+   "label": "12:27",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-12T05:15:45+01:00",
+   "label": "05:15",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-13T03:01:08+01:00",
+   "label": "03:01",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-13T17:31:02+01:00",
+   "label": "17:31",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-14T08:03:37+01:00",
+   "label": "08:03",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-15T04:29:59+01:00",
+   "label": "04:29",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-15T21:33:51+01:00",
+   "label": "21:33",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-16T15:35:31+01:00",
+   "label": "15:35",
+   "equity": 7.43
+  },
+  {
+   "t": "2026-12-17T10:03:12+01:00",
+   "label": "10:03",
    "equity": 7.43
   }
  ],
@@ -1424,128 +1424,128 @@
  ],
  "log": [
   {
-   "time": "09:03:08",
-   "agent": "Logger",
-   "text": "Durchlauf 32479: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
-   "time": "09:35:08",
-   "agent": "Logger",
-   "text": "Durchlauf 32480: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
-   "time": "09:35:22",
-   "agent": "Logger",
-   "text": "Durchlauf 32481: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
-   "time": "09:35:37",
-   "agent": "Logger",
-   "text": "Durchlauf 32482: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
-   "time": "09:35:52",
-   "agent": "Logger",
-   "text": "Durchlauf 32483: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
-   "time": "09:36:07",
-   "agent": "Logger",
-   "text": "Durchlauf 32484: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
-   "time": "09:36:22",
-   "agent": "Logger",
-   "text": "Durchlauf 32485: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
-   "time": "09:36:37",
-   "agent": "Logger",
-   "text": "Durchlauf 32486: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
-   "time": "09:36:52",
-   "agent": "Logger",
-   "text": "Durchlauf 32487: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
-   "time": "09:37:07",
-   "agent": "Logger",
-   "text": "Durchlauf 32488: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
-   "time": "09:38:41",
-   "agent": "Logger",
-   "text": "Durchlauf 32489: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
-   "time": "09:38:56",
-   "agent": "Logger",
-   "text": "Durchlauf 32490: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
-   "time": "09:57:41",
-   "agent": "Logger",
-   "text": "Durchlauf 32491: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
-   "time": "09:57:56",
-   "agent": "Logger",
-   "text": "Durchlauf 32492: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
-   "time": "09:58:11",
-   "agent": "Logger",
-   "text": "Durchlauf 32493: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
-   "time": "09:58:26",
-   "agent": "Logger",
-   "text": "Durchlauf 32494: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
-   "time": "09:58:41",
-   "agent": "Logger",
-   "text": "Durchlauf 32495: 0 Kand., 0 ok, 7,43 €",
-   "status": "Durchlauf",
-   "tone": "neutral"
-  },
-  {
    "time": "09:58:56",
    "agent": "Logger",
    "text": "Durchlauf 32496: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "09:59:11",
+   "agent": "Logger",
+   "text": "Durchlauf 32497: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "09:59:26",
+   "agent": "Logger",
+   "text": "Durchlauf 32498: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "09:59:41",
+   "agent": "Logger",
+   "text": "Durchlauf 32499: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "09:59:56",
+   "agent": "Logger",
+   "text": "Durchlauf 32500: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "10:00:11",
+   "agent": "Logger",
+   "text": "Durchlauf 32501: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "10:00:26",
+   "agent": "Logger",
+   "text": "Durchlauf 32502: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "10:00:41",
+   "agent": "Logger",
+   "text": "Durchlauf 32503: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "10:00:56",
+   "agent": "Logger",
+   "text": "Durchlauf 32504: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "10:01:11",
+   "agent": "Logger",
+   "text": "Durchlauf 32505: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "10:01:26",
+   "agent": "Logger",
+   "text": "Durchlauf 32506: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "10:01:41",
+   "agent": "Logger",
+   "text": "Durchlauf 32507: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "10:01:56",
+   "agent": "Logger",
+   "text": "Durchlauf 32508: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "10:02:11",
+   "agent": "Logger",
+   "text": "Durchlauf 32509: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "10:02:26",
+   "agent": "Logger",
+   "text": "Durchlauf 32510: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "10:02:41",
+   "agent": "Logger",
+   "text": "Durchlauf 32511: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "10:02:56",
+   "agent": "Logger",
+   "text": "Durchlauf 32512: 0 Kand., 0 ok, 7,43 €",
+   "status": "Durchlauf",
+   "tone": "neutral"
+  },
+  {
+   "time": "10:03:11",
+   "agent": "Logger",
+   "text": "Durchlauf 32513: 0 Kand., 0 ok, 7,43 €",
    "status": "Durchlauf",
    "tone": "neutral"
   }
@@ -1558,7 +1558,7 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "TrendScout",
@@ -1567,7 +1567,7 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "LiquidScout",
@@ -1576,7 +1576,7 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "Liquidity",
@@ -1585,7 +1585,7 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "Volume",
@@ -1594,7 +1594,7 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "Holder",
@@ -1603,7 +1603,7 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "RugSecurity",
@@ -1612,7 +1612,7 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "Honeypot",
@@ -1621,7 +1621,7 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "DevWallet",
@@ -1630,7 +1630,7 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "Momentum",
@@ -1639,7 +1639,7 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "Orderflow",
@@ -1648,7 +1648,7 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "Volatility",
@@ -1657,7 +1657,7 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "Candle",
@@ -1666,7 +1666,7 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "Sentiment",
@@ -1675,7 +1675,7 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "Analyst",
@@ -1684,7 +1684,7 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "Risk",
@@ -1693,7 +1693,7 @@
    "metric": "",
    "vote": -1,
    "status": "error",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "Executor",
@@ -1702,7 +1702,7 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "ExitManager",
@@ -1711,16 +1711,16 @@
    "metric": "halt",
    "vote": 0,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "MarketRegime",
    "task": "SOL-Trend; Pause bei Dump",
-   "action": "Markt ok · SOL h1 +0.16 %",
-   "metric": "SOL $56.24",
+   "action": "Markt ok · SOL h1 +0.40 %",
+   "metric": "SOL $56.21",
    "vote": 1,
    "status": "ok",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "Learner",
@@ -1738,7 +1738,7 @@
    "metric": "eq=7.4333",
    "vote": 1,
    "status": "ok",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   },
   {
    "agent": "Logger",
@@ -1747,7 +1747,7 @@
    "metric": "",
    "vote": null,
    "status": "warn",
-   "ts": "2026-12-17T09:58:41+01:00"
+   "ts": "2026-12-17T10:03:11+01:00"
   }
  ],
  "agent_count": 22,
@@ -1885,19 +1885,19 @@
   }
  ],
  "regime": {
-  "sol_usd": 56.24,
-  "sol_eur": 52.5410952,
-  "h1": 0.16,
-  "m5": 0.0,
+  "sol_usd": 56.21,
+  "sol_eur": 52.5130683,
+  "h1": 0.4,
+  "m5": 0.02,
   "paused": false,
   "src": "dexscreener",
-  "ts": "2026-12-17T09:58:41+01:00"
+  "ts": "2026-12-17T10:03:11+01:00"
  },
  "auditor": {
   "ok": true,
   "issues": [],
   "equity": 7.4333,
-  "ts": "2026-12-17T09:58:41+01:00"
+  "ts": "2026-12-17T10:03:11+01:00"
  },
  "last_buy_why": {
   "summary": "Score 41.1, Votes +8, rt 0.7627%",
@@ -1938,5 +1938,5 @@
   "agents_against": []
  },
  "ticker": [],
- "server_time": 1797497937
+ "server_time": 1797498192
 }
